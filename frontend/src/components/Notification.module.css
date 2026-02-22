@@ -1,0 +1,23 @@
+.toast {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 12px 18px;
+  border-radius: 4px;
+  color: #fff;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  opacity: 0.95;
+}
+
+.success {
+  background-color: #38a169; /* green */
+}
+.error {
+  background-color: #e53e3e; /* red */
+}
+.info {
+  background-color: #3182ce; /* blue */
+}
