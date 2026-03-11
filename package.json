@@ -1,0 +1,6 @@
+{
+  "name": "skill-swap",
+  "version": "1.0.0",
+  "description": "Skill Swap Platform - Peer-to-peer skill exchange",
+  "main": "index.js"
+}
